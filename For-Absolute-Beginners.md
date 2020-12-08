@@ -14,9 +14,7 @@ There are many ways to do this. If you have already installed git on your machin
 git clone https://github.com/Hyuto/realtime-facedetection.git
 ```
 
-If you don't have git installed you can just download it as `ZIP` file and extract it right away.
-
-![Download as ZIP](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/Download%20ZIP.png)
+If you don't have git installed you can just download it as `ZIP` file [Here](https://codeload.github.com/Hyuto/realtime-facedetection/zip/v.1.0) and extract it right away.
 
 ## 3 `cd` to `realtime-facedetection` Folder
 
