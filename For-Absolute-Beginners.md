@@ -30,6 +30,8 @@ cd "C:\Users\Wahyu Setianto\Downloads\realtime-facedetection-master"
 
 ## 4 Install Requirements
 
+> :warning: **Stable and Strong Internet Connection Needed**: If you haven't installed `tensorflow` and `Open CV` it would take roughly **600MB** to install
+
 Install Requirements via pip by running this command to your terminal
 
 ```
