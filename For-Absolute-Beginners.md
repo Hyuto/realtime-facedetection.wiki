@@ -46,7 +46,7 @@ notepad config.json
 
 ## 6 Add value inside array of `PERSONS`
 
-You can fill it by your name or some other more.
+You can fill it by your name or anything.
 
 ![Set PERSONS name](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/set%20person%20name.png)
 
