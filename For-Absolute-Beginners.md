@@ -4,7 +4,7 @@ Here how to run `Realtime Face Detection` for Absulute Beginners
 
 Open your terminal. You can choose either one that's installed on your machine. On Windows 10 you can simply press `SHIFT+RIGHT CLICK` on directory you like to open and select `Open PowerShell Window here` to open `PowerShell` terminal
 
-![Open PowerShell](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/Open%20PowerShell.png)
+![Open PowerShell](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/assets/Open%20PowerShell.png)
 
 ## 2 Clone the Repositories
 
@@ -14,13 +14,13 @@ There are many ways to do this. If you have already installed git on your machin
 git clone https://github.com/Hyuto/realtime-facedetection.git
 ```
 
-If you don't have git installed you can just download it as `ZIP` file [Here](https://codeload.github.com/Hyuto/realtime-facedetection/zip/v1.0.2) and extract it right away.
+If you don't have git installed you can just download it as `ZIP` file [Here](https://codeload.github.com/Hyuto/realtime-facedetection/zip/v1.0.3) and extract it right away.
 
 ## 3 `cd` to `realtime-facedetection` Folder
 
 You can simply copy the directory location on the head of explorer
 
-![Copy dir](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/Copy%20dir.png)
+![Copy dir](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/assets/Copy%20dir.png)
 
 and paste it to your terminal and hit `Enter` to run it.
 
@@ -50,7 +50,7 @@ notepad config.json
 
 You can fill it by your name or anything.
 
-![Set PERSONS name](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/set%20person%20name.png)
+![Set PERSONS name](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/assets/set%20person%20name.png)
 
 you can set it for more than 1 person by adding their names.
 
@@ -74,4 +74,4 @@ that's it all you've to do now is follow the instruction on your terminal.
 
 Here's example log
 
-![Example Log](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/static/Example%20Log_2.png)
+![Example Log](https://raw.githubusercontent.com/Hyuto/realtime-facedetection/master/assets/Example%20Log_2.png)
